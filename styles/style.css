@@ -19,6 +19,7 @@
 }
 
 .header-logo {
+  display: block;
   width: 148px;
 }
 
@@ -30,4 +31,8 @@
   font-size: 18px;
   font-style: normal;
   line-height: 24px;
+}
+
+.lots-list {
+  list-style: none;
 }
